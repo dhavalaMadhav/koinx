@@ -1,0 +1,62 @@
+[
+  {
+    "id": "btc",
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "holdingsQty": 0.63776,
+    "marketRate": 85320.15,
+    "totalValue": 55320.15,
+    "shortTerm": { "value": -1200.00, "qty": 0.338 },
+    "longTerm": { "value": 2400.00, "qty": 0.300 }
+  },
+  {
+    "id": "eth",
+    "name": "Ethereum",
+    "symbol": "ETH",
+    "holdingsQty": 5.6736,
+    "marketRate": 1620.15,
+    "totalValue": 9324.21,
+    "shortTerm": { "value": 55320.15, "qty": 2.332 },
+    "longTerm": { "value": 8239.29, "qty": 3.245 }
+  },
+  {
+    "id": "usdt",
+    "name": "Tether",
+    "symbol": "USDT",
+    "holdingsQty": 3096.54,
+    "marketRate": 1.15,
+    "totalValue": 3142.21,
+    "shortTerm": { "value": -1200.00, "qty": 2011.23 },
+    "longTerm": { "value": 2400.00, "qty": 902.47 }
+  },
+  {
+    "id": "matic",
+    "name": "Polygon",
+    "symbol": "MATIC",
+    "holdingsQty": 2210.00,
+    "marketRate": 2.31,
+    "totalValue": 4672.12,
+    "shortTerm": { "value": -1200.00, "qty": 802.00 },
+    "longTerm": { "value": 2400.00, "qty": 1402.00 }
+  },
+  {
+    "id": "sol",
+    "name": "Solana",
+    "symbol": "SOL",
+    "holdingsQty": 12.45,
+    "marketRate": 145.20,
+    "totalValue": 1807.74,
+    "shortTerm": { "value": -240.00, "qty": 1.65 },
+    "longTerm": { "value": 850.00, "qty": 5.85 }
+  },
+  {
+    "id": "ada",
+    "name": "Cardano",
+    "symbol": "ADA",
+    "holdingsQty": 1500.00,
+    "marketRate": 0.48,
+    "totalValue": 720.00,
+    "shortTerm": { "value": 150.00, "qty": 312.0 },
+    "longTerm": { "value": -90.00, "qty": 187.5 }
+  }
+]
